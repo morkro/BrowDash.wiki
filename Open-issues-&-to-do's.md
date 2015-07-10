@@ -1,16 +1,16 @@
 This wiki page's purpose is to track my open issues I stumble upon during development.
  
-| [General](#general) | [TextCard](#textcard) | [WeatherCard](#weathercard) | [TodoCard](#todocard) |
+| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
 | --- | --- | --- | --- |
 
-## :wrench: General
+## General
 
-## :pencil2: TextCard
+## TextCard
 ##### Bugs
 - [ ] modifying text doesn't work
 - [ ] the tooltip isn't fading out properly
 
-## :partly_sunny: WeatherCard
+## WeatherCard
 ##### Bugs
 - [ ] When weather API fails, the entire module fails. no error message nor retry
 - [ ] Geolocation not at best accuracy
@@ -19,7 +19,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] Card should update itself after some time.
 - [ ] Possibility to add a specific city
 
-## :memo: TodoCard
+## TodoCard
 ##### Bugs
 - [ ] Removes wrong items when deleting
 - [ ] "Clear completed" doesn't work
