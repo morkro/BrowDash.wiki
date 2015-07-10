@@ -5,9 +5,10 @@
 
 
 ## General
-- **Offline message:** user is suddenly offline? be nice and tell him.
-- **LockScreen:** user should be able to set a password and timeout, so that his content is protected/hidden
+- Offline message: user is suddenly offline? be nice and tell him.
+- LockScreen: user should be able to set a password and timeout, so that his content is protected/hidden
 - Add a new dialog or extend another one with a list of instructions for each card type
+- Add [snackbar](https://www.google.com/design/spec/components/snackbars-toasts.html#)
 
 ##### Open cards
 - **NotificationsCard:** setting personal alarm messages.
