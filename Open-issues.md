@@ -1,2 +1,0 @@
-| TextCard | WeatherCard | TodoCard |
-| --- | --- | --- |
