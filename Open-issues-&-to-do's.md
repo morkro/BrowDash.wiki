@@ -11,6 +11,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 ##### Bugs
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
+- [ ] If the first theme color isn't selected, the `box-shadow` is cut off. 
 
 ## TextCard
 ##### Bugs
