@@ -12,7 +12,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] Changing a card's theme is broken
 - [ ] **Settings dialog:** If the first theme color isn't selected, the `box-shadow` is cut off
 - [ ] The timer's background color remains grey when the header bar color is enabled
-- [ ] When activating the edit mode of any card, the buttons are jumping to the new position without animation
+- [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
 
 ## TextCard
 - [ ] modifying text doesn't work
