@@ -3,7 +3,14 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 | [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
 | --- | --- | --- | --- |
 
+
+***
+
+
 ## General
+##### Bugs
+- [ ] "stamping" a card doesn't work
+- [ ] Changing a card's theme is broken
 
 ## TextCard
 ##### Bugs
@@ -24,4 +31,3 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] Removes wrong items when deleting
 - [ ] "Clear completed" doesn't work
 - [ ] Doesn't count all completed tasks
-- [ ] Color can't be changed
