@@ -11,6 +11,7 @@
 - [x] ~~Add [snackbar](https://www.google.com/design/spec/components/snackbars-toasts.html#)~~
 - [ ] Should be possible to switch between dialogs
 - [ ] Delete all data at once (opt in) in settings dialog
+- [ ] Collapse cards
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
