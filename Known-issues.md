@@ -10,8 +10,8 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 ## General
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
-- [ ] **Settings dialog:** If the first theme color isn't selected, the `box-shadow` is cut off
-- [ ] The timer's background color remains grey when the header bar color is enabled
+- [x] ~~**Settings dialog:** If the first theme color isn't selected, the `box-shadow` is cut off~~
+- [x] ~~The timer's background color remains grey when the header bar color is enabled~~
 - [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
 
