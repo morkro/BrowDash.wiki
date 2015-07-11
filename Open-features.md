@@ -10,6 +10,7 @@
 - [ ] Add a new dialog or extend another one with a list of instructions for each card type
 - [x] ~~Add [snackbar](https://www.google.com/design/spec/components/snackbars-toasts.html#)~~
 - [ ] Should be possible to switch between dialogs
+- [ ] Delete all data at once (opt in) in settings dialog
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
