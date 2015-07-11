@@ -9,6 +9,7 @@
 - [ ] LockScreen: user should be able to set a password and timeout, so that his content is protected/hidden
 - [ ] Add a new dialog or extend another one with a list of instructions for each card type
 - [x] ~~Add [snackbar](https://www.google.com/design/spec/components/snackbars-toasts.html#)~~
+- [ ] Should be possible to switch between dialogs
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
