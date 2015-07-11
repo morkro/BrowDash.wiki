@@ -14,6 +14,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [x] ~~The timer's background color remains grey when the header bar color is enabled~~
 - [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
+- [ ] When opening a dialog, the button seems to be still focused and closes the dialog if the user doesn't change the focus.
 
 ## TextCard
 - [ ] modifying text doesn't work
