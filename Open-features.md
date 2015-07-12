@@ -18,7 +18,7 @@
 - [ ] **NotificationsCard:** setting personal alarm messages.
 - [ ] **DeviceCard:** statistics about your device _(like battery status and more)_.
 - [ ] **CalculcatorCard:** well, math and 
-- [ ] **CalendarCard**
+- [ ] **CalendarCard**
 
 
 ## TextCard
