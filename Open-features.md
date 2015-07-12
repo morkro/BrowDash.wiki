@@ -12,6 +12,7 @@
 - [ ] Should be possible to switch between dialogs
 - [ ] Delete all data at once (opt in) in settings dialog
 - [ ] Collapse cards
+- [ ] Export/import all localStorage data
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
