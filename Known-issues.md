@@ -1,7 +1,8 @@
 This wiki page's purpose is to track my open issues I stumble upon during development.
  
-| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
-| --- | --- | --- | --- |
+| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
+| --- | --- | --- | --- | --- |
+
 
 
 ***
@@ -23,6 +24,8 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 ## TextCard
 - [ ] modifying text doesn't work
 - [ ] the tooltip isn't fading out properly (i.e. when clicking outside the card)
+
+## CalculatorCard
 
 ## WeatherCard
 - [ ] When weather API fails, the entire module fails. no error message nor retry
