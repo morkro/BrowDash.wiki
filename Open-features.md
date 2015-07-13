@@ -11,6 +11,7 @@
 - [ ] Delete all data at once (opt in) in settings dialog
 - [ ] Collapse cards
 - [ ] Export/import all localStorage data
+- [ ] "Add card"-footer should've more rows instead of growing more in height
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
