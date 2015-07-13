@@ -1,5 +1,5 @@
-| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
-| --- | --- | --- | --- |
+| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
+| --- | --- | --- | --- | --- |
 
 ***
 
@@ -18,10 +18,14 @@
 - [ ] **NotificationsCard:** setting personal alarm messages.
 - [ ] **DeviceCard:** statistics about your device _(like battery status and more)_.
 - [ ] **CalculcatorCard:** well, math and 
-- [ ] **CalendarCard**
+- [x] ~~**CalendarCard**~~
 
 
 ## TextCard
+
+## CalculatorCard
+- [ ] Add dark/light as option
+- [ ] Result color should be optional
 
 ## WeatherCard
 - [ ] Card should update itself after some time.
