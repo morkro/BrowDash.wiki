@@ -12,10 +12,6 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 **Cards**
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
-- [x] ~~**Settings dialog:** If the first theme color isn't selected, the `box-shadow` is cut off~~
-- [x] ~~The timer's background color remains grey when the header bar color is enabled~~
-- [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
-- [x] ~~When opening a dialog, the button seems to be still focused and closes the dialog if the user doesn't change the focus.~~
 - [ ] Edit and delete button are annoying and in wrong place when interacting a lot with a card
 
 **Other**
@@ -35,3 +31,11 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] Removes wrong items when deleting
 - [ ] "Clear completed" doesn't work
 - [ ] Doesn't count all completed tasks
+
+***
+
+# History
+- [x] ~~**Settings dialog:** If the first theme color isn't selected, the `box-shadow` is cut off~~
+- [x] ~~The timer's background color remains grey when the header bar color is enabled~~
+- [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
+- [x] ~~When opening a dialog, the button seems to be still focused and closes the dialog if the user doesn't change the focus.~~
