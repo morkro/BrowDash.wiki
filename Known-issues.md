@@ -16,6 +16,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
+- [ ] "add card" button in footer seems to jump ~2px on hover
 
 ## TextCard
 - [ ] modifying text doesn't work
