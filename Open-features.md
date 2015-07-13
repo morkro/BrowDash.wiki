@@ -15,6 +15,7 @@
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
 - [ ] **DeviceCard:** statistics about your device _(like battery status and more)_.
+- [ ] **CalendarCard**
 
 ## TextCard
 
@@ -33,4 +34,4 @@
 # History
 - [x] ~~Offline message: user is suddenly offline? be nice and tell him.~~
 - [x] ~~Add [snackbar](https://www.google.com/design/spec/components/snackbars-toasts.html#)~~
-- [x] ~~**CalendarCard**~~
+- [x] ~~**CalculatorCard**~~
