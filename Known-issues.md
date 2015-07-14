@@ -12,7 +12,6 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 **Cards**
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
-- [ ] Edit and delete button are annoying and in wrong place when interacting a lot with a card
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
@@ -40,3 +39,4 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [x] ~~The timer's background color remains grey when the header bar color is enabled~~
 - [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
 - [x] ~~When opening a dialog, the button seems to be still focused and closes the dialog if the user doesn't change the focus.~~
+- [x] ~~Edit and delete button are annoying and in wrong place when interacting a lot with a card~~
