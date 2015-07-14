@@ -1,6 +1,6 @@
 This wiki page's purpose is to track my open issues I stumble upon during development.
  
-| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:calendar: CalendarCard](#calendarcard) | [:memo: TodoCard](#todocard) | [:bell: NotificationsCard](#notificationscard) |
+| [:wrench: General](#general) | [:pencil2:Card](#textcard) | [:triangular_ruler:Card](#calculatorcard) | [:partly_sunny:Card](#weathercard) | [:calendar:Card](#calendarcard) | [:memo:Card](#todocard) | [:bell:Card](#notificationscard) |
 | --- | --- | --- | --- | --- | --- | --- |
 
 
