@@ -1,8 +1,7 @@
 This wiki page's purpose is to track my open issues I stumble upon during development.
  
-| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
-| --- | --- | --- | --- | --- |
-
+| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:calendar: CalendarCard](#calendarcard) | [:memo: TodoCard](#todocard) | [:bell: NotificationsCard](#notificationscard) |
+| --- | --- | --- | --- | --- | --- | --- |
 
 
 ***
@@ -15,7 +14,6 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
-- [ ] "add card" button in footer seems to jump ~2px on hover
 
 ## TextCard
 - [ ] modifying text doesn't work
@@ -27,10 +25,14 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] When weather API fails, the entire module fails. no error message nor retry
 - [ ] Geolocation not at best accuracy
 
+## CalendarCard
+
 ## TodoCard
 - [ ] Removes wrong items when deleting
 - [ ] "Clear completed" doesn't work
 - [ ] Doesn't count all completed tasks
+
+## NotificationsCard
 
 ***
 
@@ -40,3 +42,4 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [x] ~~When activating the edit mode of any card, the buttons are jumping to the new position without animation~~
 - [x] ~~When opening a dialog, the button seems to be still focused and closes the dialog if the user doesn't change the focus.~~
 - [x] ~~Edit and delete button are annoying and in wrong place when interacting a lot with a card~~
+- [x] ~~"add card" button in footer seems to jump ~2px on hover~~
