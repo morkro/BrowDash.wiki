@@ -12,6 +12,7 @@
 - [ ] Collapse cards
 - [ ] Export/import all localStorage data
 - [ ] "Add card"-footer should've more rows instead of growing more in height
+- [ ] A trash bin. Move a card to the trash bin and it get's destroyed. Maybe keep the trash bin as a window to have a list with old cards.
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
