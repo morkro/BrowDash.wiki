@@ -11,6 +11,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 **Cards**
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
+- [ ] When a card is active, the X cursor doesn't appear over `<header>` and closing isn't possible
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
