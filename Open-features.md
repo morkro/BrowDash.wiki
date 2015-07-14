@@ -1,6 +1,5 @@
-| [:wrench: General](#general) | [:pencil2: TextCard](#textcard) | [:triangular_ruler: CalculatorCard](#calculatorcard) | [:partly_sunny: WeatherCard](#weathercard) | [:memo: TodoCard](#todocard) |
-| --- | --- | --- | --- | --- |
-
+| [:wrench: General](#general) | [:pencil2:Card](#textcard) | [:triangular_ruler:Card](#calculatorcard) | [:partly_sunny:Card](#weathercard) | [:calendar:Card](#calendarcard) | [:memo:Card](#todocard) | [:bell:Card](#notificationscard) |
+| --- | --- | --- | --- | --- | --- | --- |
 ***
 
 
@@ -20,6 +19,10 @@
 - [ ] **CalendarCard**
 
 ## TextCard
+
+## CalendarCard
+
+## NotificationsCard
 
 ## CalculatorCard
 - [ ] Add dark/light as option
