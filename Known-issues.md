@@ -12,10 +12,10 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 - [ ] "stamping" a card doesn't work
 - [ ] Changing a card's theme is broken
 - [ ] When a card is active, the X cursor doesn't appear over `<header>` and closing isn't possible
-- [ ] In dialog it's possible to click between the items, which causes the script to fail
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
+- [ ] In dialog it's possible to click between the items, which causes the script to fail
 
 ## TextCard
 - [ ] modifying text doesn't work
