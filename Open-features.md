@@ -11,6 +11,7 @@
 - [ ] Collapse cards
 - [ ] Export/import all localStorage data
 - [ ] A trash bin. Move a card to the trash bin and it get's destroyed. Maybe keep the trash bin as a window to have a list with old cards.
+- [ ] When a new features is added, the user should be notified
 
 ##### Open cards
 - [ ] **NotificationsCard:** setting personal alarm messages.
