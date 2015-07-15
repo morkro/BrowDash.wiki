@@ -15,7 +15,7 @@ This wiki page's purpose is to track my open issues I stumble upon during develo
 
 **Other**
 - [ ] When snackbar is visible, all underlying content _(i.e. the footer button)_ should move as well according [the styleguide](https://www.google.com/design/spec/components/snackbars-toasts.html)
-- [ ] In dialog it's possible to click between the items, which causes the script to fail
+- [ ] In dialog it's possible to click between the list items, which causes the script to fail
 
 ## TextCard
 - [ ] modifying text doesn't work
